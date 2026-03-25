@@ -15,5 +15,8 @@ tools/*.dll
 !tools/sfarctool.exe
 !tools/TextPet.exe
 
+# Python cache
+__pycache__/
+
 # Shortcuts
 *.lnk
